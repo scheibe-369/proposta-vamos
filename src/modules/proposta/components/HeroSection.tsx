@@ -48,7 +48,7 @@ export const HeroSection = ({ data }: Props) => {
             transition={{ duration: 1.2, ease: "easeOut" }}
             className="flex items-center gap-3"
           >
-            <img src={data.logoSrc} alt={data.logoAlt ?? "Logo"} className="h-10 md:h-14 w-auto" />
+            <img src={data.logoSrc} alt={data.logoAlt ?? "Logo"} className="h-20 md:h-28 w-auto" />
           </motion.div>
         )}
 

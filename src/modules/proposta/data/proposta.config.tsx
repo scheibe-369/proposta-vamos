@@ -1,293 +1,293 @@
 import {
-  Target,
-  Lightbulb,
-  FileText,
-  HelpCircle,
-  TrendingUp,
+  Bot,
+  Building2,
+  Route,
   BarChart3,
-  Link2,
+  Target,
+  Rocket,
+  AlertTriangle,
+  Lightbulb,
   ArrowRight,
   Clock,
-  GraduationCap,
-  Video,
-  Wrench,
+  CheckCircle2,
+  Radio,
 } from "lucide-react";
-import logo from "@/assets/logo-growthhub.png";
+import logo from "@/assets/logo-safe.png";
 import type { PropostaConfig } from "../types";
 
 /**
  * FONTE ÚNICA DE CONTEÚDO DA PROPOSTA.
  *
- * Proposta comercial: Rainoah (contato Julio), 4 agentes de IA para o comercial.
- * Conteúdo migrado de uma proposta de referência já existente, mantendo os
- * entregáveis e adaptando à identidade visual padrão do template (Method GrowthHub).
+ * Proposta comercial: Safe Group para o Grupo Vamos.
+ * Hub central de inteligência comercial para os leads da OLX, com IA
+ * pré-vendedora, jornada mapeada e integração com marketing.
  */
 
-const DocMockup = () => (
+const IAMockup = () => (
   <div className="glass-dark rounded-3xl border border-primary/20 shadow-premium overflow-hidden p-6 sm:p-8">
     <div className="flex items-center gap-2 mb-6">
       <div className="w-2 h-2 rounded-full bg-red-500/80" />
       <div className="w-2 h-2 rounded-full bg-yellow-500/80" />
       <div className="w-2 h-2 rounded-full bg-green-500/80" />
       <p className="ml-3 text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60">
-        Registro automático
-      </p>
-    </div>
-    <div className="grid grid-cols-2 gap-4 items-stretch">
-      <div className="rounded-xl bg-white/5 border border-white/10 p-4 flex flex-col justify-center">
-        <p className="text-[9px] uppercase tracking-widest text-muted-foreground/60 mb-2">Call recebida</p>
-        <p className="text-xs text-foreground/70 leading-relaxed">
-          &quot;Distribuidora Sul pediu desconto pra pedido grande da linha Reflex, falou que fecha até sexta&quot;
-        </p>
-      </div>
-      <div className="flex items-center justify-center">
-        <ArrowRight className="w-5 h-5 text-primary/60" />
-      </div>
-    </div>
-    <div className="mt-4 rounded-xl bg-primary/10 border border-primary/30 p-4">
-      <p className="text-[9px] uppercase tracking-widest text-primary mb-2">Registro estruturado</p>
-      <div className="space-y-1.5 text-[11px] text-foreground/85">
-        <p><span className="text-muted-foreground">Conta:</span> Distribuidora Sul</p>
-        <p><span className="text-muted-foreground">Interesse:</span> Linha Reflex, pedido grande</p>
-        <p><span className="text-muted-foreground">Próximo passo:</span> Enviar tabela de desconto até 6ª</p>
-      </div>
-    </div>
-  </div>
-);
-
-const AuxilioMockup = () => (
-  <div className="glass-dark rounded-3xl border border-primary/20 shadow-premium overflow-hidden p-6 sm:p-8">
-    <div className="flex items-center gap-2 mb-6">
-      <div className="w-2 h-2 rounded-full bg-red-500/80" />
-      <div className="w-2 h-2 rounded-full bg-yellow-500/80" />
-      <div className="w-2 h-2 rounded-full bg-green-500/80" />
-      <p className="ml-3 text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60">
-        Copiloto Rainoah
+        IA pré-vendedora
       </p>
     </div>
     <div className="space-y-3">
       <div className="rounded-2xl rounded-tl-sm bg-white/5 border border-white/10 p-3 max-w-[85%]">
-        <p className="text-xs text-foreground/75">Qual a diferença entre a Reflex e a Bota Trekking pro lojista?</p>
+        <p className="text-xs text-foreground/75">Vi o Hilux 2022 no anúncio, ainda está disponível?</p>
       </div>
       <div className="rounded-2xl rounded-tr-sm bg-primary/10 border border-primary/30 p-3 max-w-[90%] ml-auto">
         <p className="text-xs text-foreground/90 leading-relaxed">
-          Reflex é eletroestimulador, indicado pra dor localizada. Bota Trekking é compressão pra pernas cansadas.
-          Faixa de desconto pra lojista: até 12% em pedido fechado.
+          Está disponível sim! Você tem veículo pra dar de entrada ou vai só financiar?
         </p>
+      </div>
+      <div className="rounded-2xl rounded-tl-sm bg-white/5 border border-white/10 p-3 max-w-[85%]">
+        <p className="text-xs text-foreground/75">Tenho uma S10 2018 pra troca</p>
+      </div>
+    </div>
+    <div className="mt-4 rounded-xl bg-primary/10 border border-primary/30 p-4">
+      <p className="text-[9px] uppercase tracking-widest text-primary mb-2">Lead qualificado</p>
+      <div className="space-y-1.5 text-[11px] text-foreground/85">
+        <p><span className="text-muted-foreground">Veículo:</span> Hilux 2022</p>
+        <p><span className="text-muted-foreground">Pagamento:</span> Financiamento + troca</p>
+        <p><span className="text-muted-foreground">Troca:</span> S10 2018</p>
+        <p><span className="text-muted-foreground">Status:</span> Encaminhado ao vendedor</p>
       </div>
     </div>
   </div>
 );
 
-const ScoreMockup = () => (
+const CentralizacaoMockup = () => (
   <div className="glass-dark rounded-3xl border border-primary/20 shadow-premium overflow-hidden p-6 sm:p-8">
     <div className="flex items-center gap-2 mb-6">
-      <TrendingUp className="w-4 h-4 text-primary/70" />
+      <Building2 className="w-4 h-4 text-primary/70" />
       <p className="text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60">
-        Score de negociação
+        Hub Grupo Vamos
       </p>
     </div>
-    <div className="space-y-3">
+    <div className="mb-4 rounded-xl bg-primary/10 border border-primary/30 p-4 text-center">
+      <p className="text-lg font-bold text-primary">330 leads</p>
+      <p className="text-[9px] uppercase tracking-widest text-primary/80 mt-1">4 operações · 1 hub central</p>
+    </div>
+    <div className="space-y-2.5">
       {[
-        { conta: "Distribuidora Sul", nota: "92", status: "Quente", cor: "text-primary" },
-        { conta: "Ortopedia Center", nota: "68", status: "Andamento", cor: "text-foreground/70" },
-        { conta: "Loja Vitta", nota: "24", status: "Risco", cor: "text-destructive/80" },
+        { operacao: "Vamos Veículos · SP", leads: "128" },
+        { operacao: "Vamos Veículos · MG", leads: "94" },
+        { operacao: "Vamos Caminhões · RS", leads: "61" },
+        { operacao: "Vamos Veículos · BA", leads: "47" },
       ].map((linha) => (
-        <div key={linha.conta} className="flex items-center justify-between rounded-xl bg-white/5 border border-white/10 px-4 py-2.5">
-          <span className="text-xs text-foreground/80">{linha.conta}</span>
-          <div className="flex items-center gap-3">
-            <span className="text-sm font-bold text-foreground">{linha.nota}</span>
-            <span className={`text-[9px] font-bold uppercase tracking-widest ${linha.cor}`}>{linha.status}</span>
-          </div>
+        <div key={linha.operacao} className="flex items-center justify-between rounded-xl bg-white/5 border border-white/10 px-4 py-2.5">
+          <span className="text-xs text-foreground/80">{linha.operacao}</span>
+          <span className="text-sm font-bold text-foreground">{linha.leads}</span>
         </div>
       ))}
     </div>
   </div>
 );
 
-const RelatorioMockup = () => (
+const DashboardMockup = () => (
   <div className="glass-dark rounded-3xl border border-primary/20 shadow-premium overflow-hidden p-6 sm:p-8">
     <div className="flex items-center gap-2 mb-6">
       <BarChart3 className="w-4 h-4 text-primary/70" />
       <p className="text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60">
-        Resumo de hoje
+        Painel de métricas
       </p>
     </div>
     <div className="grid grid-cols-3 gap-3 mb-4">
       <div className="rounded-xl bg-white/5 border border-white/10 p-3 text-center">
-        <p className="text-lg font-bold text-foreground">14</p>
-        <p className="text-[8px] uppercase tracking-widest text-muted-foreground mt-1">Avançaram</p>
+        <p className="text-lg font-bold text-foreground">330</p>
+        <p className="text-[8px] uppercase tracking-widest text-muted-foreground mt-1">Recebidos</p>
       </div>
       <div className="rounded-xl bg-white/5 border border-white/10 p-3 text-center">
-        <p className="text-lg font-bold text-foreground">5</p>
-        <p className="text-[8px] uppercase tracking-widest text-muted-foreground mt-1">Travaram</p>
+        <p className="text-lg font-bold text-foreground">210</p>
+        <p className="text-[8px] uppercase tracking-widest text-muted-foreground mt-1">Qualificados</p>
       </div>
       <div className="rounded-xl bg-primary/10 border border-primary/30 p-3 text-center">
-        <p className="text-lg font-bold text-primary">3</p>
-        <p className="text-[8px] uppercase tracking-widest text-primary/80 mt-1">Críticas</p>
+        <p className="text-lg font-bold text-primary">168</p>
+        <p className="text-[8px] uppercase tracking-widest text-primary/80 mt-1">Encaminhados</p>
       </div>
+    </div>
+    <div className="space-y-1.5 text-[11px] text-foreground/80 mb-4">
+      <p><span className="text-muted-foreground">Veículo mais buscado:</span> Hilux</p>
+      <p><span className="text-muted-foreground">Pagamento predominante:</span> Financiamento com troca</p>
     </div>
     <div className="flex items-center justify-center gap-2 text-[10px] uppercase tracking-[0.3em] text-primary/70">
       <Clock className="w-3 h-3" />
-      <span>Enviado às 8h todo dia</span>
+      <span>Atualizado em tempo real</span>
     </div>
   </div>
 );
 
-const TreinamentoMockup = () => (
+const JornadaMockup = () => (
   <div className="glass-dark rounded-3xl border border-primary/20 shadow-premium overflow-hidden p-6 sm:p-8">
     <div className="flex items-center gap-2 mb-6">
-      <GraduationCap className="w-4 h-4 text-primary/70" />
+      <Route className="w-4 h-4 text-primary/70" />
       <p className="text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60">
-        Agenda de treinamento
+        Jornada do lead
       </p>
     </div>
-    <div className="space-y-3">
-      <div className="rounded-xl bg-white/5 border border-white/10 p-4">
-        <div className="flex items-center justify-between mb-1.5">
-          <p className="text-xs font-medium text-foreground/85">Treinamento 01 · Sistema</p>
-          <span className="text-[9px] font-bold uppercase tracking-widest text-primary/80">Mês 2</span>
+    <div className="space-y-2.5">
+      {[
+        { etapa: "Lead entrou", valor: 330, largura: "100%" },
+        { etapa: "Iniciou conversa", valor: 298, largura: "90%" },
+        { etapa: "Informou veículo", valor: 240, largura: "73%" },
+        { etapa: "Informou pagamento", valor: 210, largura: "64%" },
+        { etapa: "Qualificado", valor: 168, largura: "51%" },
+        { etapa: "Encaminhado ao vendedor", valor: 150, largura: "45%" },
+      ].map((linha) => (
+        <div key={linha.etapa}>
+          <div className="flex items-center justify-between mb-1">
+            <span className="text-[10px] text-foreground/75">{linha.etapa}</span>
+            <span className="text-[10px] font-bold text-foreground/90">{linha.valor}</span>
+          </div>
+          <div className="h-1.5 rounded-full bg-white/5 overflow-hidden">
+            <div className="h-full rounded-full bg-primary/70" style={{ width: linha.largura }} />
+          </div>
         </div>
-        <p className="text-[11px] text-muted-foreground leading-relaxed">
-          Painel de gestão, score de negociação e relatório gerencial
-        </p>
-      </div>
-      <div className="rounded-xl bg-primary/10 border border-primary/30 p-4">
-        <div className="flex items-center justify-between mb-1.5">
-          <p className="text-xs font-medium text-foreground/90">Treinamento 02 · Agentes de IA</p>
-          <span className="text-[9px] font-bold uppercase tracking-widest text-primary">Pós entrega</span>
-        </div>
-        <p className="text-[11px] text-foreground/80 leading-relaxed">
-          Como usar o copiloto comercial e o painel de gestão no dia a dia
-        </p>
-      </div>
+      ))}
     </div>
-    <div className="mt-6 flex items-center justify-center gap-2 text-[10px] uppercase tracking-[0.3em] text-primary/70">
-      <Video className="w-3 h-3" />
-      <span>Sessões gravadas pro time rever</span>
+    <div className="mt-5 rounded-xl bg-primary/10 border border-primary/30 p-3">
+      <p className="text-[10px] text-foreground/85">
+        Maior queda entre <span className="text-primary font-medium">informar veículo</span> e
+        {" "}<span className="text-primary font-medium">informar pagamento</span>: ponto prioritário de melhoria.
+      </p>
     </div>
   </div>
 );
 
-const ManutencaoMockup = () => (
+const MarketingMockup = () => (
   <div className="glass-dark rounded-3xl border border-primary/20 shadow-premium overflow-hidden p-6 sm:p-8">
     <div className="flex items-center gap-2 mb-6">
-      <Wrench className="w-4 h-4 text-primary/70" />
+      <Target className="w-4 h-4 text-primary/70" />
       <p className="text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60">
-        Changelog do mês
+        Sinal para o marketing
       </p>
     </div>
-    <div className="space-y-3">
-      <div className="rounded-xl bg-white/5 border border-white/10 p-4">
-        <div className="flex items-center justify-between mb-1.5">
-          <p className="text-xs font-medium text-foreground/85">Feedback do vendedor</p>
-          <span className="text-[9px] font-bold uppercase tracking-widest text-primary/80">Aplicado</span>
+    <div className="flex flex-col gap-3">
+      {[
+        { label: "Lead qualificado pela IA", status: "Confirmado" },
+        { label: "Evento enviado para a Meta", status: "Enviado" },
+        { label: "Campanha otimizada por qualidade de lead", status: "Em curso" },
+      ].map((linha, i, arr) => (
+        <div key={linha.label} className="flex flex-col items-center">
+          <div className="w-full rounded-xl bg-white/5 border border-white/10 px-4 py-2.5 flex items-center justify-between">
+            <span className="text-xs text-foreground/80">{linha.label}</span>
+            <span className="text-[9px] font-bold uppercase tracking-widest text-primary/80">{linha.status}</span>
+          </div>
+          {i < arr.length - 1 && <ArrowRight className="w-3.5 h-3.5 text-primary/50 my-1.5 rotate-90" />}
         </div>
-        <p className="text-[11px] text-muted-foreground leading-relaxed">
-          Ajuste no argumento de desconto pra linha Reflex
-        </p>
-      </div>
-      <div className="rounded-xl bg-white/5 border border-white/10 p-4">
-        <div className="flex items-center justify-between mb-1.5">
-          <p className="text-xs font-medium text-foreground/85">Performance do banco de dados</p>
-          <span className="text-[9px] font-bold uppercase tracking-widest text-primary/80">Otimizado</span>
+      ))}
+    </div>
+  </div>
+);
+
+const ExpansaoMockup = () => (
+  <div className="glass-dark rounded-3xl border border-primary/20 shadow-premium overflow-hidden p-6 sm:p-8">
+    <div className="flex items-center gap-2 mb-6">
+      <Radio className="w-4 h-4 text-primary/70" />
+      <p className="text-[10px] font-bold tracking-[0.3em] uppercase text-primary/60">
+        Canais do hub
+      </p>
+    </div>
+    <div className="space-y-2.5">
+      {[
+        { canal: "OLX", status: "Ativo", cor: "text-primary", check: true },
+        { canal: "WhatsApp", status: "Próxima etapa", cor: "text-foreground/70", check: false },
+        { canal: "Outros canais comerciais", status: "Roadmap", cor: "text-muted-foreground", check: false },
+        { canal: "Novos módulos do hub", status: "Roadmap", cor: "text-muted-foreground", check: false },
+      ].map((linha) => (
+        <div key={linha.canal} className="flex items-center justify-between rounded-xl bg-white/5 border border-white/10 px-4 py-2.5">
+          <div className="flex items-center gap-2">
+            {linha.check && <CheckCircle2 className="w-3.5 h-3.5 text-primary" />}
+            <span className="text-xs text-foreground/80">{linha.canal}</span>
+          </div>
+          <span className={`text-[9px] font-bold uppercase tracking-widest ${linha.cor}`}>{linha.status}</span>
         </div>
-        <p className="text-[11px] text-muted-foreground leading-relaxed">
-          Consulta de histórico mais rápida pro copiloto responder na hora
-        </p>
-      </div>
-      <div className="rounded-xl bg-primary/10 border border-primary/30 p-4">
-        <div className="flex items-center justify-between mb-1.5">
-          <p className="text-xs font-medium text-foreground/90">Integração CRM</p>
-          <span className="text-[9px] font-bold uppercase tracking-widest text-primary">Atualizada</span>
-        </div>
-        <p className="text-[11px] text-foreground/80 leading-relaxed">
-          API sincronizada com a versão mais recente, sem parar o sistema
-        </p>
-      </div>
+      ))}
     </div>
   </div>
 );
 
 export const proposta: PropostaConfig = {
   hero: {
-    badge: "PROPOSTA COMERCIAL · JULIO · RAINOAH",
-    titulo: "Visibilidade, controle e recompra",
-    tituloDestaque: "para o comercial da Rainoah",
+    badge: "PROPOSTA COMERCIAL · SAFE GROUP · GRUPO VAMOS",
+    titulo: "Uma central de inteligência",
+    tituloDestaque: "comercial pro Grupo Vamos",
     subtitulo:
-      "Uma rede de distribuidores em todo o Brasil gera muita conversa e pouco registro. Quatro agentes de IA cuidam do resto.",
+      "Um hub proprietário reúne os leads da OLX de todas as empresas, estados e unidades do grupo. Uma IA faz a pré-venda. O time comercial entra só com o cliente já qualificado.",
     logoSrc: logo,
-    logoAlt: "GrowthHub",
+    logoAlt: "Safe Group",
     ctaLabel: "Ver como funciona",
     scrollTargetId: "momento-atual",
   },
 
   marquee: {
     items: [
-      "4 AGENTES DE IA",
-      "REGISTRO AUTOMÁTICO",
-      "COPILOTO DE VENDAS",
-      "SCORE DE NEGOCIAÇÃO",
-      "RELATÓRIO DIÁRIO",
-      "TUDO NO CRM ATUAL",
+      "HUB CENTRAL DE LEADS",
+      "IA PRÉ-VENDEDORA",
+      "MULTIEMPRESA E MULTIESTADO",
+      "JORNADA MAPEADA",
+      "DADOS PARA O MARKETING",
+      "OLX HOJE, WHATSAPP DEPOIS",
     ],
   },
 
   momentoAtual: {
     eyebrow: "O CENÁRIO HOJE",
-    titulo: "Trinta anos de produto resolvido, comercial que não escala",
+    titulo: "Operação nacional, leads espalhados",
     subtitulo:
-      "A Rainoah tem parque fabril e linha completa de massageadores. A rede de distribuidores no Brasil inteiro ainda depende de WhatsApp e memória.",
+      "O Grupo Vamos opera diferentes empresas, estados e unidades. Cada uma recebe leads da OLX do seu jeito, sem um ponto único de controle.",
     desafio: {
       titulo: "Como é hoje",
-      icone: Target,
+      icone: AlertTriangle,
       items: [
-        "O que foi falado se perde: histórico de call e negociação vive só no WhatsApp e na cabeça do vendedor.",
-        "O vendedor responde sozinho: dúvida de voltagem, modelo ou prazo vira consulta interna que trava a negociação.",
-        "Ninguém sabe como está cada negócio: sem critério objetivo, negociação parada parece igual a negociação quente.",
+        "Leads distribuídos entre empresas, estados e unidades, sem visão única da operação.",
+        "A pré-venda depende do vendedor: qualificar veículo, pagamento e troca consome tempo que podia ir pro fechamento.",
+        "Ninguém enxerga onde o cliente abandona a jornada, entre a entrada do lead e o vendedor.",
       ],
     },
     solucao: {
       titulo: "Como passa a ser",
       icone: Lightbulb,
       items: [
-        "Cada interação vira resumo automático, com dores, objeções e próximo passo já registrados.",
-        "O agente de auxílio comercial responde na hora, com o argumento que já funcionou antes.",
-        "Cada negociação recebe uma nota de 0 a 100. A gestão age enquanto o negócio ainda existe.",
+        "Um hub único centraliza os leads da OLX de todas as empresas, estados e unidades do grupo.",
+        "A IA pré-vendedora atende, identifica veículo, pagamento e troca, e qualifica antes de encaminhar.",
+        "A jornada completa fica mapeada etapa por etapa, com os pontos exatos de abandono visíveis.",
       ],
     },
   },
 
   ecossistema: {
-    eyebrow: "OS QUATRO AGENTES",
-    titulo: "Um agente pra cada etapa do comercial",
+    eyebrow: "COMO O HUB FUNCIONA",
+    titulo: "Cinco camadas, uma só operação",
     subtitulo:
-      "Todos operam sobre o CRM que a Rainoah já usa. Nenhum sistema novo para o time aprender.",
+      "Atendimento, centralização, jornada, métricas e marketing conectados dentro da mesma estrutura.",
     pilares: [
       {
-        icone: FileText,
-        titulo: "Documentação automática",
-        descricao: "Transforma cada interação em resumo com dores, objeções e próximo passo.",
+        icone: Bot,
+        titulo: "IA pré-vendedora",
+        descricao: "Atende o lead, identifica veículo, pagamento e troca, e qualifica antes de encaminhar.",
       },
       {
-        icone: HelpCircle,
-        titulo: "Auxílio comercial",
-        descricao: "Responde dúvidas de produto e política e sugere argumento de venda na hora.",
+        icone: Building2,
+        titulo: "Centralização multiempresa",
+        descricao: "Empresas, estados e unidades do grupo reunidos em uma única estrutura de operação.",
       },
       {
-        icone: TrendingUp,
-        titulo: "Score de negociação",
-        descricao: "Nota de 0 a 100 por negociação, considerando etapas, tempo e qualidade do registro.",
+        icone: Route,
+        titulo: "Jornada mapeada",
+        descricao: "Cada etapa do cliente, da entrada do lead até o vendedor, visível e rastreável.",
       },
       {
         icone: BarChart3,
-        titulo: "Relatório gerencial",
-        descricao: "Resumo diário do que avançou, travou e precisa de decisão, sem cobrar planilha de ninguém.",
+        titulo: "Dashboard de métricas",
+        descricao: "Leads recebidos, qualificados e encaminhados, por origem, veículo e forma de pagamento.",
       },
       {
-        icone: Link2,
-        titulo: "Fundação única",
-        descricao: "Tudo roda integrado ao CRM que a Rainoah já usa, sem sistema novo pra aprender.",
+        icone: Target,
+        titulo: "Inteligência para o marketing",
+        descricao: "Dados reais de qualificação alimentam a Meta para campanhas cada vez mais assertivas.",
       },
     ],
   },
@@ -295,158 +295,159 @@ export const proposta: PropostaConfig = {
   featureTabs: {
     tabs: [
       {
-        label: "DOCUMENTAÇÃO",
-        icone: FileText,
-        titulo: "Documentação automática pra SDRs",
+        label: "IA PRÉ-VENDEDORA",
+        icone: Bot,
+        titulo: "Uma pré-vendedora que nunca dorme",
         descricao:
-          "Cada call, cada conversa de lojista e cada negociação de marca própria vira registro, sem depender da memória do vendedor.",
+          "A IA assume a parte inicial e repetitiva da conversa. O vendedor entra depois, com o cliente já qualificado e o contexto pronto.",
         itens: [
-          "Resumo objetivo com dores, objeções e próximo passo",
-          "Preenche automaticamente perfil, região e interesse do lead",
-          "Gera follow-up sugerido já escrito, no tom da Rainoah",
-          "Mantém histórico contínuo por conta",
+          "Recebe e atende o lead assim que ele chega pela OLX",
+          "Identifica o veículo de interesse: carro, caminhão ou outro disponível na operação",
+          "Pergunta sobre veículo de troca e método de pagamento",
+          "Encaminha pro vendedor responsável assim que o lead está qualificado",
         ],
-        mockup: <DocMockup />,
+        mockup: <IAMockup />,
       },
       {
-        label: "AUXÍLIO COMERCIAL",
-        icone: HelpCircle,
-        titulo: "Um copiloto pra cada vendedor",
+        label: "CENTRALIZAÇÃO",
+        icone: Building2,
+        titulo: "Todas as operações, uma estrutura só",
         descricao:
-          "Vendedor novo produz como vendedor antigo, em semanas e não em meses. O agente responde antes que a dúvida trave a negociação.",
+          "Diferentes empresas, estados e unidades do Grupo Vamos passam a operar dentro do mesmo hub, sem perder a identidade de cada operação.",
         itens: [
-          "Responde dúvidas de produto, voltagem, modelo e garantia",
-          "Consulta a política comercial: faixas de desconto e condições",
-          "Sugere argumento de quebra de objeção com base no que já funcionou",
-          "Monta rascunho de proposta e mensagem",
+          "Visão única de empresas, estados e unidades do grupo",
+          "Leads organizados por origem, operação e responsável",
+          "Status de cada oportunidade visível em tempo real",
+          "Uma camada central de inteligência sobre uma operação distribuída",
         ],
-        mockup: <AuxilioMockup />,
+        mockup: <CentralizacaoMockup />,
       },
       {
-        label: "SCORE DE PROCESSO",
-        icone: TrendingUp,
-        titulo: "Uma nota pra cada negociação",
-        descricao:
-          "A gestão passa a agir sobre a negociação enquanto ela ainda existe, não depois que o cliente já sumiu.",
-        itens: [
-          "Nota de 0 a 100 considerando etapas, tempo de resposta e qualidade do registro",
-          "Aponta etapas puladas: qualificação incompleta, proposta sem diagnóstico",
-          "Sinaliza risco de perda antes do cliente sumir",
-          "Painel de gestão com nota média e ranking por vendedor e região",
-        ],
-        mockup: <ScoreMockup />,
-      },
-      {
-        label: "RELATÓRIO GERENCIAL",
+        label: "DASHBOARD",
         icone: BarChart3,
-        titulo: "Gestão comercial em cinco minutos por dia",
+        titulo: "A operação inteira em um painel",
         descricao:
-          "Resumo diário do que avançou, do que travou e do que precisa de decisão hoje, sem cobrar planilha de ninguém.",
+          "Métricas de volume, qualidade e comportamento do lead, sem depender de planilha ou de perguntar pra cada unidade.",
         itens: [
-          "Resumo diário: o que avançou, o que travou e o que precisa de decisão",
-          "Destaque das três contas mais críticas do dia",
-          "Fechamento semanal com evolução de nota e desempenho",
-          "Alerta imediato para contas grandes em risco",
+          "Quantidade de leads recebidos, atendidos, qualificados e encaminhados",
+          "Origem dos leads e interesse por tipo de veículo",
+          "Método de pagamento e presença de veículo na troca",
+          "Taxas de avanço entre etapas da jornada",
         ],
-        mockup: <RelatorioMockup />,
+        mockup: <DashboardMockup />,
       },
       {
-        label: "TREINAMENTO",
-        icone: GraduationCap,
-        titulo: "Dois treinamentos pra destravar o time",
+        label: "JORNADA",
+        icone: Route,
+        titulo: "Onde o cliente avança e onde ele para",
         descricao:
-          "Depois da ativação, o time comercial recebe dois treinamentos ao vivo: um pra dominar o sistema, outro pra tirar o máximo dos quatro agentes no dia a dia.",
+          "O hub não é só um atendente de IA. É uma ferramenta de diagnóstico da operação comercial inteira.",
         itens: [
-          "Treinamento 1: uso do sistema e do painel de gestão",
-          "Treinamento 2: como tirar o máximo de cada agente",
-          "Sessões gravadas, disponíveis pro time rever quando quiser",
-          "Espaço aberto pra dúvidas depois da virada de chave",
+          "Mapeamento completo: entrada do lead até o encaminhamento ao vendedor",
+          "Identificação exata da etapa onde mais se perde intenção de compra",
+          "Comparação de performance entre operações e abordagens",
+          "Base para decidir os próximos passos de otimização",
         ],
-        mockup: <TreinamentoMockup />,
+        mockup: <JornadaMockup />,
       },
       {
-        label: "MANUTENÇÃO",
-        icone: Wrench,
-        titulo: "Manutenção pensada pra evoluir, não só sustentar",
+        label: "MARKETING",
+        icone: Target,
+        titulo: "Dados comerciais alimentando a campanha",
         descricao:
-          "Todo mês o sistema fica mais rápido e mais afiado. Melhoria entra a partir do feedback real do time comercial, não só quando algo quebra.",
+          "A IA identifica quem só iniciou contato e quem realmente avançou. Esse sinal vira dado de qualidade pra Meta.",
         itens: [
-          "Melhoria contínua com base no feedback direto dos vendedores",
-          "Otimização de velocidade de resposta e do banco de dados",
-          "Atualização de APIs e integrações sempre que a Rainoah mudar de ferramenta",
-          "Pequenas melhorias e novas funcionalidades dentro do escopo já acordado",
+          "Diferencia lead que apenas conversou de lead que qualificou",
+          "Envia eventos de avanço real pra Meta, não só de geração de lead",
+          "Marketing deixa de otimizar só para volume e passa a otimizar para avanço comercial",
+          "Ciclo fechado: campanha gera lead, IA qualifica, dado volta pro marketing",
         ],
-        mockup: <ManutencaoMockup />,
+        mockup: <MarketingMockup />,
+      },
+      {
+        label: "EXPANSÃO",
+        icone: Rocket,
+        titulo: "A OLX é o ponto de partida",
+        descricao:
+          "Validado o hub com a OLX, a Safe expande a inteligência pra WhatsApp e outros canais comerciais viáveis pro Grupo Vamos.",
+        itens: [
+          "WhatsApp: IA atendendo os leads que chegam diretamente pelo canal",
+          "Outros canais comerciais integráveis, conforme viabilidade técnica",
+          "Novas automações a partir dos gargalos identificados na operação",
+          "Novos módulos no hub, conforme os dados revelarem oportunidades",
+        ],
+        mockup: <ExpansaoMockup />,
       },
     ],
   },
 
   jornada: {
-    eyebrow: "IMPLEMENTAÇÃO EM 2 MESES",
+    eyebrow: "IMPLEMENTAÇÃO",
     titulo: "Cada etapa entrega algo",
-    tituloDestaque: "funcionando e validado pelo time",
+    tituloDestaque: "funcionando e validado pela operação",
     subtitulo:
-      "Sem grande virada de chave no fim. Só entrega validada, etapa após etapa.",
+      "Sem grande virada de chave no fim. Só entrega validada, etapa após etapa, até o hub cobrir toda a operação.",
     etapas: [
       {
         numero: 1,
         titulo: "Imersão",
         descricao:
-          "Duas sessões pra mapear o funil comercial real, levantamento técnico do CRM e canal de atendimento, e critérios da nota definidos.",
+          "Mapeamento das empresas, estados e unidades do Grupo Vamos, e levantamento técnico da integração com a OLX.",
       },
       {
         numero: 2,
         titulo: "Fundação",
         descricao:
-          "Base de conhecimento treinada em catálogo, política comercial e argumentos, com integração completa ao CRM que a Rainoah já usa.",
+          "Construção do hub, estruturação das operações na plataforma e configuração da IA pré-vendedora com o catálogo de veículos.",
       },
       {
         numero: 3,
         titulo: "Piloto",
         descricao:
-          "Documentação automática e auxílio comercial liberados pra um grupo piloto de vendedores, com ajustes a partir do uso real.",
+          "Hub e IA ativados em uma operação piloto, com os fluxos de pré-venda e qualificação ajustados a partir do uso real.",
       },
       {
         numero: 4,
         titulo: "Painel completo",
         descricao:
-          "Score de negociação e relatório gerencial diário entram em operação, com painel de gestão liberado.",
+          "Dashboard de métricas e mapeamento da jornada entram em operação para todas as empresas e estados do grupo.",
       },
       {
         numero: 5,
         titulo: "Ativação",
         descricao:
-          "Treinamento ao vivo com o time comercial, liberação dos quatro agentes pra operação inteira e acompanhamento diário na primeira semana.",
+          "Hub liberado pra toda a operação do Grupo Vamos, com a estrutura pronta pra expansão a WhatsApp e outros canais.",
       },
     ],
   },
 
   investimento: {
     eyebrow: "O CUSTO DE NÃO TER",
-    titulo: "Antes e depois dos quatro agentes",
+    titulo: "Antes e depois do hub",
     subtitulo:
-      "O comercial da Rainoah antes de ter registro, copiloto e controle automatizados, e depois.",
+      "A operação comercial do Grupo Vamos antes de ter centralização, IA e dados conectados, e depois.",
     cenarioAtual: {
       titulo: "Cenário Atual",
       label: "HOJE",
-      destaque: "Comercial na memória do vendedor",
-      subtitulo: "Sem registro, sem critério",
+      destaque: "Operação distribuída, sem visibilidade",
+      subtitulo: "Leads espalhados, jornada invisível",
       items: [
-        "Histórico de negociação vive só no WhatsApp e na cabeça do vendedor",
-        "Cada dúvida de produto vira consulta interna que trava a venda",
-        "Negociação parada parece igual a negociação quente, sem critério objetivo",
+        "Leads distribuídos entre empresas, estados e operações, sem uma visão única",
+        "Pré-venda depende do vendedor, sem padrão entre unidades",
+        "Ninguém enxerga onde o cliente abandona o processo comercial",
+        "Marketing otimiza campanha sem saber quais leads realmente avançam",
       ],
     },
     cenarioFuturo: {
-      titulo: "Cenário Rainoah",
-      label: "COM OS 4 AGENTES",
-      destaque: "Comercial com visibilidade total",
-      subtitulo: "Registro, copiloto e controle automatizados",
+      titulo: "Cenário Grupo Vamos",
+      label: "COM O HUB SAFE",
+      destaque: "Operação centralizada e mensurável",
+      subtitulo: "Hub, IA e dados conectados",
       items: [
-        "Cada interação registrada automaticamente, com próximo passo já definido",
-        "Copiloto comercial responde dúvidas de produto e política na hora",
-        "Nota de 0 a 100 por negociação, direto no painel de gestão",
-        "Relatório gerencial pronto todo dia, sem cobrar planilha de ninguém",
+        "Todos os leads da OLX centralizados em um único hub, por empresa, estado e unidade",
+        "IA pré-vendedora qualifica o cliente e encaminha o vendedor com contexto pronto",
+        "Jornada completa mapeada, com pontos de abandono visíveis",
+        "Dados comerciais alimentando o marketing pra campanhas mais inteligentes",
       ],
     },
   },
@@ -457,62 +458,56 @@ export const proposta: PropostaConfig = {
     planos: [
       {
         eyebrow: "IMPLEMENTAÇÃO",
-        nome: "Setup dos Quatro Agentes",
+        nome: "Construção do Hub",
         descricao:
-          "Mapeamento do processo, construção dos quatro agentes e ativação assistida, em 2 meses.",
-        valor: "R$ 6.997",
+          "Construção do hub, estruturação das operações do Grupo Vamos e configuração completa da IA pré-vendedora.",
+        valor: "R$ 15.000",
         periodo: "pagamento único",
         rotuloValor: "implementação completa",
         itens: [
-          "Mapeamento do processo comercial e construção dos quatro agentes",
-          "Base de conhecimento treinada em catálogo, política e argumentos",
-          "Integração completa com o CRM que a Rainoah já usa",
-          "Painel de gestão com nota por negociação e ranking",
-          "2 treinamentos comerciais ao vivo: uso do sistema e uso dos agentes",
-          "Ativação assistida com acompanhamento diário na primeira semana",
+          "Construção do hub proprietário e estruturação das operações do Grupo Vamos na plataforma",
+          "Integração inicial com a OLX",
+          "Desenvolvimento e configuração da IA pré-vendedora",
+          "Fluxos de pré-venda e qualificação de leads",
+          "Encaminhamento automático para os vendedores responsáveis",
+          "Dashboard de métricas e mapeamento da jornada de compra",
+          "Estrutura inicial de dados para otimização de marketing",
+          "Infraestrutura preparada para futuras integrações, como WhatsApp e outros canais",
         ],
         observacao:
-          "Requer acesso ao CRM, catálogo atualizado, política comercial vigente e cerca de 2h do time comercial nas duas primeiras semanas.",
+          "Requer acesso à conta da OLX, dados das empresas, estados e unidades do grupo, e alinhamento inicial com o time comercial.",
       },
       {
-        eyebrow: "MANUTENÇÃO",
-        nome: "Manutenção Mensal",
+        eyebrow: "RECORRÊNCIA",
+        nome: "Operação do Hub",
         descricao:
-          "Tudo que mantém os quatro agentes rodando, evoluindo e sempre atualizados.",
-        valor: "R$ 1.799",
+          "Tudo que mantém o hub e a IA rodando, evoluindo e conectados à operação real do Grupo Vamos.",
+        valor: "R$ 7.500",
         periodo: "/mês",
         rotuloValor: "mensalidade fixa",
         destaque: true,
         itens: [
-          "Monitoramento e correção de falhas dos quatro agentes",
-          "Atualização de APIs e integrações, incluindo CRM e canal de atendimento",
-          "Melhoria contínua dos agentes com base no feedback direto dos vendedores",
-          "Otimização de velocidade de resposta e do banco de dados",
-          "Atualização da base com produtos, políticas e argumentos novos",
-          "Pequenas melhorias e novas funcionalidades dentro do escopo já acordado",
-          "Canal direto pra dúvidas e demandas, com relatório mensal de uso e desempenho",
+          "Operação contínua da IA pré-vendedora e da infraestrutura do hub",
+          "Monitoramento e manutenção da integração com a OLX",
+          "Acompanhamento das métricas e evolução do mapeamento de jornada",
+          "Ajustes na IA conforme o comportamento real dos leads",
+          "Suporte contínuo à operação do Grupo Vamos",
+          "Estrutura pronta pra expansão a novos canais e módulos, conforme o projeto evoluir",
         ],
         observacao:
-          "Cobre manutenção e evolução dentro do escopo entregue. Funcionalidades fora do escopo original são orçadas à parte.",
+          "Cobre operação e evolução dentro do escopo entregue. Expansão para novos canais, como WhatsApp, é orçada à parte quando ativada.",
       },
     ],
   },
 
   cta: {
     eyebrow: "PRÓXIMO PASSO",
-    titulo: "Bora tirar o comercial",
-    tituloDestaque: "da cabeça do vendedor?",
+    titulo: "Bora centralizar a jornada",
+    tituloDestaque: "comercial do Grupo Vamos?",
     descricao:
       "Proposta com validade de 15 dias. Qualquer ponto do escopo pode ser ajustado antes da assinatura, é só chamar que a gente alinha.",
     botaoLabel: "Falar no WhatsApp",
     botaoLink:
-      "https://wa.me/5521991083870?text=Ol%C3%A1!%20Quero%20falar%20sobre%20a%20proposta.",
-  },
-
-  footer: {
-    logoSrc: logo,
-    siteUrl: "https://methodgrowthhub.com.br",
-    siteLabel: "methodgrowthhub.com.br",
-    nota: "Desenvolvido por Method Growth Hub · Tecnologia e automação sob medida para operações comerciais.",
+      "https://wa.me/5527999584889?text=Ol%C3%A1!%20Quero%20falar%20sobre%20a%20proposta%20do%20hub%20Safe%20para%20o%20Grupo%20Vamos.",
   },
 };
